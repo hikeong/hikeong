@@ -1,4 +1,4 @@
-{"version":1,"login":"hikeong","visible":{"card":true,"farm":false},"picked":["mini","detective","scholar","vacation","spotted","java"],"auto":["mini","detective","scholar","vacation","spotted","java"],"settings":{"card":"켜기"},"card":{"ability":{"stats":{"먹성":80,"꾸준함":53,"해결력":61,"협동심":58,"잡식성":68,"청소력":31},"overall":59,"best":"먹성","type":"대식가"},"name":"hikeong","pig":"java"},
+{"version":1,"login":"hikeong","visible":{"card":true,"farm":false},"picked":["mini","detective","scholar","vacation","spotted","java","samgyeopsal"],"auto":["mini","detective","scholar","vacation","spotted","java"],"settings":{"card":"켜기","max":"7","rest":"비워두기","pigs":["미니피그","탐정 돼지","선비 돼지","휴가 돼지","얼룩돼지","Java 돼지","삼겹살 돼지"]},"card":{"ability":{"stats":{"먹성":80,"꾸준함":53,"해결력":61,"협동심":58,"잡식성":68,"청소력":31},"overall":59,"best":"먹성","type":"대식가"},"name":"hikeong","pig":"java"},
   "pigs": [
     ["basic",["2025-06-12",2711,"산책",2711,216]],
     ["black",[null,14,"산책",0,0]],
